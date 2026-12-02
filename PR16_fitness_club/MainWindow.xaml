@@ -1,12 +1,12 @@
 ﻿<Window x:Class="PR16_fitness_club.MainWindow"
         xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
-        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
-        xmlns:local="clr-namespace:PR16_fitness_club"
-        mc:Ignorable="d"
-        Title="MainWindow" Height="450" Width="800">
+        Title="Фитнес-клуб — Информационная система"
+        Height="720" Width="1150"
+        WindowStartupLocation="CenterScreen"
+        Background="{StaticResource LightBrush}">
     <Grid>
-        
+        <!-- Сюда будут загружаться страницы -->
+        <Frame x:Name="MainFrame" NavigationUIVisibility="Hidden"/>
     </Grid>
 </Window>
