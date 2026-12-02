@@ -11,7 +11,7 @@ namespace PR16_fitness_club.Pages
             UserLabel.Text = "Пользователь: " + user;
         }
 
-        // Обратите внимание на параметры (object sender, RoutedEventArgs e) 
+
         private void GoSubs(object sender, RoutedEventArgs e)
         {
             NavigationService.Navigate(new SubscriptionsPage());
